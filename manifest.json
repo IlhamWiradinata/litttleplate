@@ -1,0 +1,19 @@
+{
+  "name": "LittlePlate — Pendamping Cerdas untuk Gizi Si Kecil",
+  "short_name": "LittlePlate",
+  "description": "Pendamping cerdas untuk gizi si kecil: pantau tumbuh kembang, menu MPASI, NutriChat, dan edukasi gizi.",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "id",
+  "background_color": "#FFF9EF",
+  "theme_color": "#8B243B",
+  "categories": ["health", "lifestyle", "education"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

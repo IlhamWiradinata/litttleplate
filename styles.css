@@ -160,3 +160,9 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #94A3B8;
     }
+
+/* PWA: beri ruang untuk home indicator / notch saat mode standalone */
+.lp-mobile-nav { padding-bottom: env(safe-area-inset-bottom, 0px); }
+@media (display-mode: standalone) {
+  body { overscroll-behavior-y: none; }
+}

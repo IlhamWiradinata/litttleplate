@@ -24,3 +24,26 @@ melainkan di database Supabase (Postgres, paket gratis): akun, profil anak, pert
 - Password dikelola Supabase Auth (tidak lagi disimpan di browser). Akses data dibatasi aturan RLS di `schema.sql`.
 - Siapa pun masih bisa mendaftar sebagai Kader. Untuk produksi, tambahkan persetujuan admin sebelum akun Kader aktif.
 - Kunci `sb_publishable_...` memang aman berada di sisi klien selama RLS aktif. Jangan pernah menaruh `service_role` key di file ini.
+
+
+## Pembaruan pengelolaan akun administrator
+
+- Tab **Master User** kini menyediakan tombol **Ubah data** pada setiap akun.
+- Admin dapat memperbarui nama, nomor HP, Puskesmas, data anak untuk akun Ibu, serta RT/RW dan identitas Posyandu untuk akun Kader.
+- Email login dan peran akun ditampilkan sebagai informasi tetap dan tidak diubah melalui formulir ini.
+- Perubahan profil disimpan melalui fungsi Supabase `admin_update_profile`.
+
+**Penting:** jalankan ulang file `schema.sql` pada Supabase SQL Editor agar fungsi `admin_update_profile` dibuat. Skrip ini menggunakan `create or replace function`, sehingga aman untuk memperbarui fungsi yang sudah ada. Setelah itu, deploy ulang seluruh file proyek.
+
+Konten bahan makanan, resep, artikel, modul, prompt, kategori, dan daftar faskes tetap dimuat dari `public.app_content`. JavaScript hanya menyediakan struktur kosong dan logika aplikasi; tidak menyimpan salinan daftar konten tersebut. Pilihan bahan kalkulator juga dimulai kosong, mengikuti data bahan yang dimuat dari database.
+
+
+## Upload video NutriEducation dari administrator
+
+1. Jalankan ulang `schema.sql` di Supabase SQL Editor. Bagian Storage akan membuat bucket publik `mpasi-videos` dengan batas ukuran 100 MB dan kebijakan agar semua pengguna dapat menonton, tetapi hanya admin yang dapat mengunggah, mengubah, atau menghapus file.
+2. Login sebagai administrator, buka tab **Modul NutriEducation**, lalu pilih **Tambah** atau **Ubah** pada modul.
+3. Isi judul dan materi, kemudian pada bagian **Video Edukasi NutriEducation** tempel tautan YouTube/URL video atau pilih file video dari perangkat.
+4. Klik **Simpan**. URL video disimpan bersama data modul pada `public.app_content`; file video disimpan di Storage bucket `mpasi-videos`.
+5. Buka akun Ibu > NutriEducation untuk memastikan video tampil dan dapat diputar.
+
+Format unggahan: MP4, WebM, OGG, atau MOV; ukuran maksimal 100 MB. Untuk file yang lebih besar, kompres video terlebih dahulu atau gunakan tautan YouTube.

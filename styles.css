@@ -1,0 +1,162 @@
+* {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #FDFBF7;
+      color: #2D3748;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    @keyframes pulseSoft {
+      0%, 100% { transform: scale(1); opacity: 0.92; }
+      50% { transform: scale(1.04); opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes barLoad {
+      0% { width: 8%; }
+      50% { width: 68%; }
+      100% { width: 100%; }
+    }
+
+    .animate-pulse-soft {
+      animation: pulseSoft 2s ease-in-out infinite;
+    }
+
+    .animate-fade-in {
+      animation: fadeInUp 0.32s ease-out forwards;
+    }
+
+    .animate-bar-load {
+      animation: barLoad 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+
+
+    /* Manual record management in the Puskesmas dashboard */
+    .puskesmas-delete-note { color: #9F334B; }
+    @media (max-width: 640px) {
+      .puskesmas-record-actions button { min-height: 40px; }
+    }
+
+    /* LittlePlate cheerful dashboard theme */
+    .little-dashboard h1 { color: #84243B !important; letter-spacing: -0.035em; }
+    .little-dashboard h2 { color: #176F68 !important; }
+    .little-dashboard h3 { color: #A33B45 !important; }
+    .little-dashboard .dashboard-eyebrow { color: #C45B22 !important; }
+    .little-dashboard .dashboard-card-title { color: #8B2940 !important; }
+    .little-dashboard .dashboard-stat:nth-child(1) { background: linear-gradient(135deg,#FFF0F2,#FFFFFF); border-color:#FFC6D0; }
+    .little-dashboard .dashboard-stat:nth-child(2) { background: linear-gradient(135deg,#E5FAF2,#FFFFFF); border-color:#A8E6CF; }
+    .little-dashboard .dashboard-stat:nth-child(3) { background: linear-gradient(135deg,#F1ECFF,#FFFFFF); border-color:#D6C7FF; }
+    .little-dashboard .dashboard-stat:nth-child(4) { background: linear-gradient(135deg,#FFF1D9,#FFFFFF); border-color:#FFD18A; }
+    .little-dashboard .dashboard-panel { box-shadow: 0 10px 28px rgba(132,36,59,.07); }
+    .little-dashboard .dashboard-illustration { filter: drop-shadow(0 7px 10px rgba(120,55,45,.10)); }
+    .little-dashboard .dashboard-deco-strip {
+      background: linear-gradient(110deg,#FFF0D6 0%,#FCE8F0 48%,#E3F8EF 100%);
+      border: 1px solid #F3D7C8;
+    }
+    @media (max-width: 640px) {
+      .little-dashboard .dashboard-hero-copy { max-width: 78%; }
+      .little-dashboard .dashboard-hero-art { width: 112px; right: -4px; bottom: -5px; opacity: .96; }
+      .little-dashboard .dashboard-fruit-art { width: 86px; }
+    }
+
+
+    .lp-app-shell { background: #fffaf3; }
+    .lp-sidebar { box-shadow: 8px 0 28px rgba(132,36,59,.035); }
+    .lp-side-link { color:#4F3940; }
+    .lp-side-link:hover { background:#FFF2E8; color:#8B243B; }
+    .lp-side-link.active { background:linear-gradient(100deg,#FFE0E7,#FFF0E5); color:#9C2949; box-shadow:inset 3px 0 #E94F7A; }
+    .lp-topbar { box-shadow:0 4px 20px rgba(132,36,59,.035); }
+    .lp-hero { background:linear-gradient(112deg,#E5F8F6 0%,#FFF1C9 50%,#FFE4E9 100%); border:1px solid #F2D4C6; box-shadow:0 10px 28px rgba(132,36,59,.07); }
+    .lp-hero-art { filter:drop-shadow(0 8px 12px rgba(120,55,45,.12)); }
+    .lp-summary-card { min-height:112px; box-shadow:0 8px 20px rgba(132,36,59,.045); transition:transform .2s ease,box-shadow .2s ease; }
+    .lp-summary-card:hover { transform:translateY(-2px); box-shadow:0 12px 24px rgba(132,36,59,.09); }
+    .lp-pink { background:linear-gradient(135deg,#FFE7EC,#FFF8F7); border-color:#FFC6D2; }
+    .lp-mint { background:linear-gradient(135deg,#DDF8EC,#F8FFFB); border-color:#AEE8D1; }
+    .lp-lilac { background:linear-gradient(135deg,#EEE8FF,#FBF9FF); border-color:#D5C7F7; }
+    .lp-yellow { background:linear-gradient(135deg,#FFF0D4,#FFFAED); border-color:#FFD38E; }
+    .lp-summary-emoji { font-size:clamp(28px,4vw,43px); line-height:1; flex-shrink:0; }
+    .lp-panel-heading { background:linear-gradient(105deg,#159F8D,#5BD0B2); }
+    .lp-tip-card { background:linear-gradient(130deg,#FFE4EA,#FFF0F1 65%,#FFD5DF); box-shadow:0 8px 20px rgba(132,36,59,.05); }
+    .lp-menu-panel { background:linear-gradient(120deg,#FFF0D2,#FFF9EA); }
+    .lp-food-tile { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:7px; min-height:112px; padding:12px 8px; border-radius:20px; background:rgba(255,255,255,.86); border:1px solid #F6DCA8; box-shadow:0 4px 12px rgba(153,93,35,.06); color:#743B2D; }
+    .lp-food-tile:hover { transform:translateY(-2px); background:#fff; }
+    .lp-food-tile span { font-size:30px; line-height:1; }
+    .lp-food-tile strong { font-size:11px; text-align:center; line-height:1.25; }
+    .lp-cheer-panel { background:linear-gradient(120deg,#DFF9ED,#F1FFF8); border:1px solid #BCEBD8; }
+    .lp-mobile-nav button { min-height:48px; }
+    @media (max-width: 640px) {
+      .lp-hero { min-height:190px; padding:18px 16px; }
+      .lp-hero-art { width:55%; max-height:170px; right:-8px; }
+      .lp-summary-card { min-height:96px; gap:8px; padding:10px; }
+      .lp-summary-emoji { font-size:28px; }
+      .lp-tip-card { min-height:245px; }
+      .lp-food-tile { min-height:98px; }
+    }
+
+
+    /* Welcoming LittlePlate authentication screen */
+    .lp-auth-page {
+      position:relative; isolation:isolate; overflow:hidden;
+      background:radial-gradient(circle at 10% 16%,#FFE0E9 0,transparent 24%),
+                 radial-gradient(circle at 92% 18%,#DDF7F0 0,transparent 25%),
+                 linear-gradient(135deg,#FFF8E9 0%,#FFFDF8 48%,#F0FCF7 100%);
+    }
+    .lp-auth-page:before,.lp-auth-page:after { content:"";position:absolute;z-index:-1;border-radius:999px;pointer-events:none; }
+    .lp-auth-page:before { width:340px;height:340px;left:-155px;top:32%;background:#FFE8D7;opacity:.65; }
+    .lp-auth-page:after { width:420px;height:420px;right:-210px;top:12%;background:#DDF5ED;opacity:.7; }
+    .lp-auth-header { position:relative;z-index:3; }
+    .lp-auth-brand { color:#84243B; }
+    .lp-auth-kader { background:linear-gradient(110deg,#FFFDF7,#FFF0D8);border:1px solid #F4D49C;color:#7D3540;box-shadow:0 6px 18px rgba(132,36,59,.08); }
+    .lp-auth-stage { position:relative;display:flex;align-items:center;justify-content:center;flex:1;width:100%;padding:28px 18px 34px; }
+    .lp-auth-card { position:relative;z-index:2;width:100%;max-width:520px;padding:30px 30px 28px;border:1px solid rgba(240,197,180,.85);border-radius:34px;background:rgba(255,255,255,.94);box-shadow:0 24px 65px rgba(128,54,62,.13),0 5px 16px rgba(255,174,90,.10); }
+    .lp-auth-card:before { content:"";position:absolute;inset:8px;border:1px solid #FFF0D8;border-radius:27px;pointer-events:none; }
+    .lp-auth-logo { position:relative;z-index:1;filter:drop-shadow(0 5px 8px rgba(132,36,59,.10)); }
+    .lp-auth-title { color:#81243C!important;letter-spacing:-.035em; }
+    .lp-auth-subtitle { color:#765A61!important; }
+    .lp-auth-tabs { background:linear-gradient(100deg,#FFF0D7,#FDE8EE);border:1px solid #F7DDC9; }
+    .lp-auth-tabs button { color:#79505A; }
+    .lp-auth-tabs button.lp-auth-active { color:#fff;background:linear-gradient(110deg,#EF4E79,#FF9D38);box-shadow:0 5px 14px rgba(239,78,121,.22); }
+    .lp-auth-card label { color:#81334A!important;font-weight:700; }
+    .lp-auth-card input,.lp-auth-card select { border:1px solid #F2D3D3!important;background:linear-gradient(110deg,#FFF8F7,#FFFEFC)!important;color:#49343A!important;border-radius:15px!important;min-height:49px; }
+    .lp-auth-card input:focus,.lp-auth-card select:focus { border-color:#EF8AA4!important;box-shadow:0 0 0 3px rgba(239,138,164,.16)!important; }
+    .lp-auth-submit { background:linear-gradient(100deg,#F04478 0%,#FF8B53 56%,#FFB52E 100%)!important;box-shadow:0 9px 20px rgba(239,93,105,.22)!important;border-radius:16px!important; }
+    .lp-auth-submit:hover { filter:saturate(1.12) brightness(1.02);transform:translateY(-1px); }
+    .lp-auth-art { position:absolute;z-index:1;width:min(34vw,390px);max-height:440px;object-fit:contain;bottom:20px;left:max(0px,calc(50% - 700px));pointer-events:none;filter:drop-shadow(0 12px 16px rgba(112,66,54,.10)); }
+    .lp-auth-art-right { left:auto;right:max(0px,calc(50% - 700px));transform:scaleX(-1);width:min(31vw,350px); }
+    .lp-auth-sparkle { position:absolute;z-index:0;font-size:34px;opacity:.85;animation:pulseSoft 2.8s ease-in-out infinite; }
+    .lp-auth-footer { color:#8A6B6D!important; }
+    @media(max-width:900px) { .lp-auth-art{width:250px;left:-45px;opacity:.36}.lp-auth-art-right{right:-55px;left:auto;width:230px;opacity:.35}.lp-auth-card{max-width:540px} }
+    @media(max-width:640px) {
+      .lp-auth-stage{padding:22px 14px 28px;}
+      .lp-auth-card{padding:25px 19px 22px;border-radius:27px;}
+      .lp-auth-card:before{inset:6px;border-radius:21px;}
+      .lp-auth-art{width:150px;left:-45px;bottom:8px;opacity:.18;}
+      .lp-auth-art-right{width:145px;right:-40px;left:auto;bottom:10px;opacity:.18;}
+      .lp-auth-header{padding-top:14px!important;}
+      .lp-auth-brand-sub{max-width:155px;line-height:1.3;}
+    }
+
+    /* Subtle scrollbar styling */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FDFBF7;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
